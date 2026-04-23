@@ -1,0 +1,23 @@
+# Runtime state
+MiniverseApp/.miniverse/
+
+# Local toolchain and installed dependencies
+MiniverseApp/.tools/
+MiniverseApp/miniverse/node_modules/
+MiniverseApp/miniverse/demo/node_modules/
+MiniverseApp/miniverse/packages/*/node_modules/
+
+# Build outputs
+MiniverseApp/miniverse/demo/dist/
+MiniverseApp/miniverse/packages/*/dist/
+MiniverseApp/miniverse/.vite/
+MiniverseApp/miniverse/**/*.tsbuildinfo
+MiniverseApp/miniverse/my-miniverse/
+
+# Local secrets/config
+.env
+*.local
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
